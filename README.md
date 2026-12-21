@@ -75,7 +75,7 @@ The server log shows every cache event:
 **Needs:** Docker Desktop.
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Krishipatel29/employee-cache-api.git
 cd employee-cache-api
 docker compose up --build
 ```
